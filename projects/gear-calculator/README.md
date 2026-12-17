@@ -2,7 +2,13 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-A small calculator for trying gear combinations and seeing how they change torque, speed, and direction.
+What happens to torque and speed when I change a gear? I wrote a browser calculator to try different combinations from my Principles of Engineering class.
+
+## Use the calculator
+
+Download [Gear_Calculator.html](Gear_Calculator.html) with GitHub’s **Download raw file** button. Open the saved file in a browser. The page works offline and contains all the HTML, CSS and JavaScript.
+
+For example, try a 20-tooth gear driving a 40-tooth gear at 100 RPM. With an external mesh, the second gear turns at 50 RPM in the opposite direction. [See the calculation checks](results.md).
 
 ## At a glance
 
@@ -21,19 +27,13 @@ A small calculator for trying gear combinations and seeing how they change torqu
 | [Results](results.md) | Calculation checks, assumptions, and physical testing still to do |
 | [Sources](sources.md) | Equation references and coding resources |
 
-## Use the calculator
-
-Open [Gear_Calculator.html](Gear_Calculator.html), click GitHub's **Download raw file** button, then open the downloaded file in a browser. No installation or internet connection is needed after downloading. GitHub displays the source code; it does not run the calculator on this page.
-
-You can also open that same file in Notepad or VS Code. All the HTML, CSS, and JavaScript is in one file.
-
 ## Background
 
 In late September 2026, my Principles of Engineering class at CTC got me interested in how gear sizes affect torque and speed. I wanted a small project where I could enter different combinations and check the results.
 
 ## Current status
 
-The calculator handles two to nine gears using tooth counts or pitch diameters. Connections can be external meshes, shared shafts, or uncrossed chains. The interface is deliberately basic, with uneven spacing and ordinary browser buttons. Results assume no friction losses.
+The calculator handles two to nine gears using tooth counts or pitch diameters. Connections can be external meshes, shared shafts, or uncrossed chains. Results assume no friction losses.
 
 ## Next steps
 

@@ -54,3 +54,7 @@ Check for `update()`, confirm the code is reached, and make sure the OpMode is r
 ## Read next
 
 [Hardware mapping](03-hardware.md). Reference: [FIRST Java OpMode tutorial](https://ftc-docs.firstinspires.org/en/latest/programming_resources/tutorial_specific/android_studio/creating_op_modes/Creating-and-Running-an-Op-Mode-%28Android-Studio%29.html).
+
+---
+
+[← Previous](01-setup.md) · [Lesson 2 of 12](guides.md) · [Next →](03-hardware.md)

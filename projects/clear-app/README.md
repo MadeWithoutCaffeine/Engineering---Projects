@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Features](features.md) · [Screenshots](photos.md) · [Desktop view](photos.md#website-version) · [Mobile view](photos.md#mobile-version) · [Results](results.md) · [Sources](sources.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-A personal web app I created to bring everyday information into one workspace and reduce the need to switch between apps.
+I created Clear so I could check my notes, tasks and events in one place. I use the web version on my phone, and I’m working on making updates more reliable.
 
 ## At a glance
 

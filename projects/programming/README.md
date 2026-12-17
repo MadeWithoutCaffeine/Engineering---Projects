@@ -1,11 +1,14 @@
 # Programming Projects
 
-[All projects](../../README.md) · [Programming projects](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
+[All projects](../../README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-Choose a software project or a practical coding reference.
+## Tools I use
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [FTC Programming Guides](ftc-programming-guides/README.md) | Twelve step-by-step Java guides and eight example OpModes, from telemetry to Pedro Pathing | Written reference · robot testing pending |
-| [Gear Ratio and Torque Calculator](../gear-calculator/README.md) | HTML, CSS, and JavaScript calculator for gear combinations | Working · calculation checks passed |
-| [Clear — Your Everyday Space](../clear-app/README.md) | Personal web workspace for everyday information, tasks, and records | In use · ongoing development |
+- [Gear Ratio and Torque Calculator](../gear-calculator/README.md) — Download a self-contained HTML tool or inspect the [calculation checks](../gear-calculator/results.md).
+- [Clear](../clear-app/README.md) — See how I organize notes, events and tasks in [desktop and mobile web views](../clear-app/photos.md).
+
+## Learn FTC programming
+
+The [FTC Programming Guides](ftc-programming-guides/README.md) cover twelve lessons and eight Java examples. The examples passed host-side checks with test doubles. SDK builds and physical robot tests are still pending.
+
+[Start with setup](ftc-programming-guides/01-setup.md) · [Choose a lesson](ftc-programming-guides/guides.md) · [Java examples](ftc-programming-guides/examples/README.md) · [Blocks illustrations](ftc-programming-guides/blocks.md)

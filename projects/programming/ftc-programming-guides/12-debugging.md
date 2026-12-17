@@ -62,3 +62,7 @@ Write the code revision, hardware configuration, starting conditions, expected b
 ## Read next
 
 Return to [Guides](guides.md) or choose a file from [Examples](examples/README.md).
+
+---
+
+[← Previous](11-pedro-auto.md) · [Lesson 12 of 12](guides.md)

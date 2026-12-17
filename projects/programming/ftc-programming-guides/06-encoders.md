@@ -45,3 +45,7 @@ Never leave a stalled motor trying to reach an impossible target. A timeout is a
 ## Read next
 
 [IMU](07-imu.md). Reference: [REV encoder modes](https://docs.revrobotics.com/duo-control/hello-robot-blocks/part-3/using-encoder).
+
+---
+
+[← Previous](05-mecanum.md) · [Lesson 6 of 12](guides.md) · [Next →](07-imu.md)

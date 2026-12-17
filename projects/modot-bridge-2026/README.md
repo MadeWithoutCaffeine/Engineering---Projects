@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-My first MoDOT bridge competition: researching designs, drawing my own plans, building a balsa bridge, and learning how much the string connections matter during testing.
+My balsa bridge weighed **28.65 g** and supported **13.2 lb**. When I got it back, the frame was still standing. Two loose strings showed me where to focus my next round of testing.
 
 ## At a glance
 

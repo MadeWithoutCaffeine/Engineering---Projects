@@ -51,3 +51,7 @@ An absent OpMode usually means a failed build, wrong device/project, `@Disabled`
 ## Read next
 
 [Telemetry](02-telemetry.md). Reference: [FIRST Android Studio OpModes](https://ftc-docs.firstinspires.org/en/latest/programming_resources/tutorial_specific/android_studio/creating_op_modes/Creating-and-Running-an-Op-Mode-%28Android-Studio%29.html).
+
+---
+
+[Lesson 1 of 12](guides.md) · [Next →](02-telemetry.md)

@@ -65,3 +65,7 @@ Run the localization test without a path. Check that position and heading follow
 Unresolved `com.pedropathing` imports indicate dependency/sync issues. A null follower often means the Quickstart stub remains. Wrong measured motion means localizer configuration needs attention. Poor tracking after correct localization calls for drivetrain/follower tuning. Change one thing at a time.
 
 References: [Installation](https://pedropathing.com/docs/pathing/installation), [Mecanum](https://pedropathing.com/docs/pathing/tuning/drivetrain/mecanum), [Localization](https://pedropathing.com/docs/pathing/tuning/localization), [Foresight](https://pedropathing.com/docs/pathing/tuning/foresight), [Constants](https://pedropathing.com/docs/pathing/tuning/constants).
+
+---
+
+[← Previous](09-organization.md) · [Lesson 10 of 12](guides.md) · [Next →](11-pedro-auto.md)

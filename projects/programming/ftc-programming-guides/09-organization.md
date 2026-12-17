@@ -72,3 +72,7 @@ Commit a working baseline, use descriptive commit messages, and keep experiments
 ## Read next
 
 [Pedro installation](10-pedro-setup.md).
+
+---
+
+[← Previous](08-autonomous.md) · [Lesson 9 of 12](guides.md) · [Next →](10-pedro-setup.md)

@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-I'm considering competing at the Southeast Missouri Regional Science Fair again during my junior year and my senior year. I have several possible projects to draw from, but I haven't chosen a topic yet.
+I’m considering returning to the Southeast Missouri Regional Science Fair in my junior and senior years. I want to choose a question I can investigate with repeatable measurements.
 
 ## At a glance
 

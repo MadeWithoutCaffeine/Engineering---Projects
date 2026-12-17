@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-I'm the programmer and primary CAD designer for the LEOPOLD Gear Heads. I also handle 3D printing and custom-part production for our robot.
+On the LEOPOLD Gear Heads, I work on both sides of a mechanism. I design and print the parts, write the controls and help troubleshoot the assembled robot.
 
 ## At a glance
 
@@ -15,9 +15,12 @@ I'm the programmer and primary CAD designer for the LEOPOLD Gear Heads. I also h
 
 ## My contribution
 
-I develop and maintain the robot controls, design custom parts and assemblies in Inventor, and handle printing and part production. I also contribute to assembly and troubleshooting.
-
-I work on how the parts fit and how the code controls them, then help troubleshoot the assembled robot. I also teach teammates parts of the process.
+| Area | My work |
+| --- | --- |
+| Programming | Develop and maintain robot controls. |
+| Mechanical design | Model parts and assemblies in Autodesk Inventor and check how they fit. |
+| Manufacturing | Print custom parts, help assemble the robot and troubleshoot mechanisms with the team. |
+| Teaching | Help teammates learn the tools and take on parts of the process. |
 
 ## 3D printing and helping other students
 
@@ -35,7 +38,7 @@ I donated my Bambu Lab P1S to my school so other students could use it and learn
 
 I want to build on the help I already give teammates by teaching younger students introductory programming, CAD, and 3D printing. The goal is to help them take on parts of the robot and keep those skills on the team.
 
-The linked programming collection is a teaching reference. Its examples are separate from verified competition code; compilation and physical robot checks remain pending as recorded in the guides.
+The linked programming collection is a teaching reference. Its examples are separate from competition code. Host checks passed with test doubles. Real SDK builds and robot tests remain pending.
 
 ## Resources
 

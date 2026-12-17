@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-My 3D-printed RC airplane build, from printed parts to assembly, electronics setup, and eventual flight testing.
+I’m printing and assembling an Eclipson Vortex from Eclipson’s design. I’ve printed wing and airframe sections and bought the main electronics. The build is paused before final assembly and flight testing.
 
 ## At a glance
 

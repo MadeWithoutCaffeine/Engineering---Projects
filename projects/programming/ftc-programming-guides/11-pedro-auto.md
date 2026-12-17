@@ -56,3 +56,7 @@ Repeat the same path from the same marked start several times. Record final posi
 A robot that thinks it is already at the end may have the wrong start pose. A correct-looking curve with wrong motion suggests localization, directions, or coordinate assumptions. For missing methods like `followPath` or `getPose`, check version mixing: this baseline uses `follow` and `pose`.
 
 References: [Poses](https://pedropathing.com/docs/pathing/guide/pose-creation), [Paths](https://pedropathing.com/docs/pathing/guide/path-creation), [Follower states](https://pedropathing.com/docs/pathing/guide/follow-state).
+
+---
+
+[← Previous](10-pedro-setup.md) · [Lesson 11 of 12](guides.md) · [Next →](12-debugging.md)

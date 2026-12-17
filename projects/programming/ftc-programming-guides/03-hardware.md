@@ -47,3 +47,7 @@ A mapping exception points to the selected configuration, name, or device type. 
 ## Read next
 
 [Controls and servos](04-controls.md). References: [FIRST samples](https://github.com/FIRST-Tech-Challenge/FtcRobotController/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples), [REV encoder basics](https://docs.revrobotics.com/duo-control/hello-robot-blocks/part-3/using-encoder).
+
+---
+
+[← Previous](02-telemetry.md) · [Lesson 3 of 12](guides.md) · [Next →](04-controls.md)

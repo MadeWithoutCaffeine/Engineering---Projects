@@ -49,3 +49,7 @@ After this display-only demo works, add one mechanism at a time. Keep drivetrain
 ## Read next
 
 [Organization](09-organization.md), then [Pedro setup](10-pedro-setup.md).
+
+---
+
+[← Previous](07-imu.md) · [Lesson 8 of 12](guides.md) · [Next →](09-organization.md)

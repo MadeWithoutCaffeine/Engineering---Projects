@@ -62,3 +62,7 @@ Java trigonometry expects radians. Incorrect hub orientation can make yaw unreli
 ## Read next
 
 [Autonomous sequences](08-autonomous.md). Reference: [FIRST universal IMU guide](https://ftc-docs.firstinspires.org/en/latest/programming_resources/imu/imu.html).
+
+---
+
+[← Previous](06-encoders.md) · [Lesson 7 of 12](guides.md) · [Next →](08-autonomous.md)

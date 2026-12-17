@@ -51,3 +51,7 @@ One incorrect motor direction can make the robot fight itself. Test corners inde
 ## Read next
 
 [Encoders](06-encoders.md). Reference: [FIRST drivetrain samples](https://github.com/FIRST-Tech-Challenge/FtcRobotController/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples).
+
+---
+
+[← Previous](04-controls.md) · [Lesson 5 of 12](guides.md) · [Next →](06-encoders.md)

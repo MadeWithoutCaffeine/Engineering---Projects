@@ -51,3 +51,7 @@ If a held button toggles repeatedly, check that `previousA` is not declared insi
 ## Read next
 
 [Mecanum TeleOp](05-mecanum.md). Reference: [FIRST sample OpModes](https://github.com/FIRST-Tech-Challenge/FtcRobotController/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples).
+
+---
+
+[← Previous](03-hardware.md) · [Lesson 4 of 12](guides.md) · [Next →](05-mecanum.md)

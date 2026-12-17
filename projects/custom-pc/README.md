@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Receipts](receipts.md) · [System details](verification.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-I researched and built a compact desktop PC to learn how the hardware and software work together. It started with an Intel Arc A770, and I later upgraded to an RTX 3080 while keeping the original card.
+I built a compact desktop around an Intel Arc A770, then upgraded to an RTX 3080. Fitting everything into a small case meant checking compatibility and cooling before I ordered parts.
 
 ## At a glance
 

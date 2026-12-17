@@ -2,7 +2,7 @@
 
 [All projects](../../../README.md) · [Project home](README.md) · [Guides](guides.md) · [Examples](examples/README.md) · [Blocks illustrations](blocks.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-A practical FTC Java reference for setting up a robot, understanding its code, and building toward autonomous path following. Pick a subject, follow the steps, then try the matching example.
+I organized these twelve FTC Java lessons around questions I encounter as a robot programmer. Start with [your first OpMode](01-setup.md) or go straight to the [eight examples](examples/README.md).
 
 ## At a glance
 

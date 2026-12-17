@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-I'm applying to Non-Trivial because I want to take on a research project with a useful question behind it. I hope I get accepted, but I know there are many other applicants, so I'm keeping that uncertainty in mind.
+I’m applying to Non-Trivial because I want to investigate a question I can answer with evidence. I haven’t chosen a topic, and the application outcome is still open.
 
 ## At a glance
 

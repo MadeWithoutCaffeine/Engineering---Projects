@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-Two classmates and I are working with our engineering instructor on designs and ideas for the American Rocketry Challenge. I want to try competing and get more experience taking my interest in aerospace through design, testing, and improvement.
+Two classmates and I are exploring ideas for the American Rocketry Challenge with our engineering instructor. We’re still comparing designs.
 
 ## At a glance
 

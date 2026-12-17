@@ -1,43 +1,50 @@
 # Engineering Projects
 
-**Michael Polanczyk · Builds, experiments, and what I learn**
+[Michael Polanczyk](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio) · [Robotics and team awards](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio/blob/main/robotics.md) · [Photography](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio/tree/main/photography) · [License](LICENSE)
 
-[Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio) · [Portfolio engineering](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio/blob/main/engineering.md) · [Engineering](README.md) · [Photography](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio/tree/main/photography)
+I build robot parts, write software and investigate how designs perform. Each project opens with my role and the latest documented progress.
 
-Choose a project below for the story, media, costs, and results. My [personal portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio) covers my background, robotics experience, achievements, and interests.
+[Builds and experiments](#builds-and-experiments) · [Work in progress](#work-in-progress) · [Programming](#programming-projects) · [Plans](#planned-projects)
 
-## Choose a project
+<a id="choose-a-project"></a>
+
+## Builds and experiments
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Eclipson Vortex RC Airplane](projects/rc-airplane/README.md) | A 3D-printed airplane build, from printing and assembly to electronics and flight preparation. | Paused · target: end of summer 2027 |
-| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | A balsa bridge competition build, including design decisions, construction, and testing. | Tested · 13.2 lb supported at 28.65 g |
-| [Custom PC Build](projects/custom-pc/README.md) | A compact PC build, from component research and assembly to an RTX 3080 upgrade. | Built and in use |
-| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | Programming, CAD, and custom-part production for the LEOPOLD Gear Heads. | Ongoing team work |
-| [Portable Workshop Design](projects/portable-workshop/README.md) | My CAD design for a portable workshop with an open workspace and a sliding-door office. | Design in progress |
-| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | An eighth-grade science fair investigation into wing shape and lift. | Completed science fair project |
-| [American Rocketry Challenge](projects/american-rocketry-challenge/README.md) | A three-student rocketry project developing competition ideas with our engineering instructor. | Early design and planning |
+| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | How two string connections affected a balsa bridge under load. | Tested · 13.2 lb at 28.65 g |
+| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | Robot controls, Inventor assemblies and custom parts for the LEOPOLD Gear Heads. | Ongoing team work |
+| [Custom PC Build](projects/custom-pc/README.md) | Component selection, compact assembly and the move from an Arc A770 to an RTX 3080. | Built and in use |
+| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | An eighth-grade investigation that earned a Naval Science Award. | Completed study |
+
+## Work in progress
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [Eclipson Vortex RC Airplane](projects/rc-airplane/README.md) | Printing and assembling an Eclipson aircraft from a supplied design. | Paused · summer 2027 target |
+| [Portable Workshop Design](projects/portable-workshop/README.md) | An Inventor model for a portable workspace with a separate office. | CAD in progress |
 
 ## Programming projects
 
-[Browse programming projects](projects/programming/README.md)
-
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Gear Ratio and Torque Calculator](projects/gear-calculator/README.md) | A small calculator for exploring gear ratios, torque, speed, and direction. | Working · calculation checks passed |
-| [Clear — Your Everyday Space](projects/clear-app/README.md) | A personal web workspace for everyday information, tasks, and records. | In use · ongoing development |
-| [FTC Programming Guides](projects/programming/ftc-programming-guides/README.md) | Step-by-step FTC Java guides and example code, from telemetry to Pedro Pathing. | Written reference · robot testing pending |
+| [Gear Ratio and Torque Calculator](projects/gear-calculator/README.md) | Explore how gear combinations affect speed, direction and torque. | Calculation checks passed |
+| [Clear — Your Everyday Space](projects/clear-app/README.md) | A web workspace for notes, tasks, events and records. | In use · ongoing development |
+| [FTC Programming Guides](projects/programming/ftc-programming-guides/README.md) | Twelve Java lessons, eight example OpModes and illustrated logic. | Teaching reference · robot tests pending |
+
+[Browse software and teaching resources](projects/programming/README.md)
 
 ## Planned projects
 
-| Project or collection | Focus | Status |
+| Project | Focus | Status |
 | --- | --- | --- |
-| [Non-Trivial — Research Plans](projects/non-trivial-research/README.md) | My application, possible research directions, and plans to collaborate with a friend. | Applying · acceptance and topic undecided |
-| [SEMO Science Fair — Future Research](projects/semo-science-fair-plans/README.md) | Possible junior- and senior-year research entries, with a topic still to choose. | Considering junior- and senior-year entries · topic undecided |
-| [Project Ideas and Planning](projects/project-ideas/README.md) | Ideas for aircraft, rocketry, structures, photography, filament drying, and target shooting. | Rough concepts |
+| [American Rocketry Challenge](projects/american-rocketry-challenge/README.md) | A team design project with two classmates and our engineering instructor. | Early planning |
+| [Non-Trivial — Research Plans](projects/non-trivial-research/README.md) | Possible research questions and collaboration with a friend. | Applying · topic undecided |
+| [SEMO Science Fair — Future Research](projects/semo-science-fair-plans/README.md) | Possible junior- and senior-year investigations. | Considering entry |
+| [Project Ideas and Planning](projects/project-ideas/README.md) | Early ideas for flight, structures, photography and the workshop. | Concepts |
 
 ## How the projects are organized
 
-Each project has an overview with links to the build story, photos, costs, or results where available. I keep future plans separate from work I have finished.
+Open a project for its design choices, evidence and limits. For a closer look, start with the [bridge load test](projects/modot-bridge-2026/videos.md), [calculator checks](projects/gear-calculator/results.md) or [first FTC lesson](projects/programming/ftc-programming-guides/01-setup.md).
 
-[License](LICENSE)
+[Back to projects](#engineering-projects) · [Personal portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)

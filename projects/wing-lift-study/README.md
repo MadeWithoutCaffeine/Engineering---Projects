@@ -2,7 +2,7 @@
 
 [All projects](../../README.md) · [Project home](README.md) · [Portfolio](https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio)
 
-In eighth grade, I investigated how airplane-wing shape affects lift. It was a chance to take my interest in aircraft and turn it into a science fair experiment.
+How does the shape of a wing affect lift? I investigated that question in eighth grade and received a Naval Science Award at the Southeast Missouri Regional Science Fair.
 
 ## At a glance
 
